@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
 import Script from 'next/script';
-import { getAllTools, getToolById, getRelatedTools } from '@/lib/tools';
+import { getAllTools, getToolById, getRelatedTools } from '@/lib/tools-server';
 import { generateToolStructuredData } from '@/lib/structured-data';
 import ToolDetail from '@/components/ToolDetail';
 import RelatedTools from '@/components/RelatedTools';

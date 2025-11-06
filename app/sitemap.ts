@@ -1,5 +1,5 @@
 import { MetadataRoute } from 'next';
-import { getAllTools } from '@/lib/tools';
+import { getAllTools } from '@/lib/tools-server';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const tools = getAllTools();

@@ -3,6 +3,8 @@
 import { Tool } from '@/lib/types';
 import { getCategoryLabel } from '@/lib/tools';
 import { trackExternalLink } from '@/lib/analytics';
+import ReactMarkdown from 'react-markdown';
+import remarkGfm from 'remark-gfm';
 import {
   DocumentTextIcon,
   CodeBracketIcon,
@@ -81,11 +83,12 @@ export default function ToolDetail({ tool }: ToolDetailProps) {
           )}
         </div>
 
-        {/* Full Description */}
+        {/* Full Description with Markdown */}
         <div className="mb-8 pb-8 border-b border-gray-200">
-          <h2 className="text-2xl font-bold text-gray-900 mb-4">Description</h2>
-          <div className="prose prose-lg max-w-none text-gray-600">
-            {tool.fullDescription}
+          <div className="prose prose-lg max-w-none prose-headings:text-gray-900 prose-h1:text-3xl prose-h2:text-2xl prose-h2:mt-8 prose-h2:mb-4 prose-h3:text-xl prose-p:text-gray-600 prose-li:text-gray-600 prose-a:text-janelia-teal hover:prose-a:text-janelia-teal/80 prose-strong:text-gray-900 prose-code:text-janelia-teal prose-code:bg-gray-100 prose-code:px-1 prose-code:py-0.5 prose-code:rounded prose-pre:bg-gray-900 prose-pre:text-gray-100">
+            <ReactMarkdown remarkPlugins={[remarkGfm]}>
+              {tool.fullDescription}
+            </ReactMarkdown>
           </div>
         </div>
 
