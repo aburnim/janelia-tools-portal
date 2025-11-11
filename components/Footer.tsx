@@ -39,12 +39,12 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   className="hover:text-janelia-teal transition-colors"
                 >
-                  Janelia Website
+                  Janelia Home
                 </a>
               </li>
               <li>
                 <a
-                  href="https://www.janelia.org/open-science"
+                  href="https://www.janelia.org/open-science/overview"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-janelia-teal transition-colors"

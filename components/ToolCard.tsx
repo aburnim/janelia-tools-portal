@@ -14,12 +14,18 @@ export default function ToolCard({ tool }: ToolCardProps) {
       className="group block bg-white rounded-lg border border-gray-200 overflow-hidden hover:shadow-lg transition-shadow duration-300"
     >
       {/* Image */}
-      <div className="relative h-48 bg-gray-200 flex items-center justify-center overflow-hidden">
-        <div className="text-gray-400 text-sm text-center px-4">
-          Image Placeholder
-          <br />
-          <span className="text-xs">{tool.image}</span>
-        </div>
+      <div className="relative h-48 bg-gray-900 flex items-center justify-center overflow-hidden">
+        {tool.image ? (
+          <img
+            src={tool.image}
+            alt={tool.title}
+            className="max-h-full max-w-full object-contain"
+          />
+        ) : (
+          <div className="text-gray-400 text-sm text-center px-4">
+            No image available
+          </div>
+        )}
       </div>
 
       {/* Content */}

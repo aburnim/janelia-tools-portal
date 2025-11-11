@@ -30,6 +30,7 @@ export interface Tool {
     github?: string;
     documentation?: string;
     paper?: string;
+    commercial?: string;
   };
   tags: string[];
   specifications?: string[];

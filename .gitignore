@@ -34,3 +34,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# custom 
+TEMPLATE.md
+OPTIONAL_FIELDS.md
+oldREADME.md
+DEPLOYMENT.md
+CONTENT_GUIDE.md

@@ -16,6 +16,7 @@ links:
   homepage: "https://www.janelia.org/open-science/2-photon-random-access-mesoscope"
   documentation: "https://www.janelia.org/open-science/2-photon-random-access-mesoscope"
   paper: "https://doi.org/10.7554/eLife.14472"
+  commercial: "https://www.thorlabs.com/newgrouppage9.cfm?objectgroup_id=10646"
 
 tags:
   - "microscopy"
